@@ -1,5 +1,5 @@
 {
-  "batchId": "batch-sample",
+  "batchId": "batch-sample-edge-cases",
   "documents": [
     {
       "docId": "DOC-000001",
@@ -187,6 +187,240 @@
       "fileName": "agenda.docx",
       "sha256": "f174b50144f6ca573f4f952b54b03ebc5eb56d3b05ad1c9b3f15d15015265042",
       "sizeBytes": 30122
+    },
+    {
+      "docId": "DOC-000017",
+      "custodian": "jsmith",
+      "docType": "email",
+      "parentId": null,
+      "fileName": "nested-context.eml",
+      "sha256": "2129d3322863b33b2218e0ce12596a3e2b3fda44a36dba547246454d9ec0e97a",
+      "sizeBytes": 1200,
+      "sentDate": "2024-04-01T10:00:00Z",
+      "from": "sender@example.com",
+      "to": [
+        "reviewer@example.com"
+      ],
+      "subject": "Nested context",
+      "body": "Please inspect the attached package."
+    },
+    {
+      "docId": "DOC-000020",
+      "custodian": "mlee",
+      "docType": "email",
+      "parentId": null,
+      "fileName": "nested-context.eml",
+      "sha256": "09c6b5d309b9efb8493e46dd8bcde5574def0d14b23e99a2bb44774860821154",
+      "sizeBytes": 1200,
+      "sentDate": "2024-04-01T10:00:00Z",
+      "from": "sender@example.com",
+      "to": [
+        "reviewer@example.com"
+      ],
+      "subject": "Nested context",
+      "body": "Please inspect the attached package."
+    },
+    {
+      "docId": "DOC-000018",
+      "custodian": "jsmith",
+      "docType": "attachment",
+      "parentId": "DOC-000017",
+      "fileName": "outer.eml",
+      "sha256": "a0fa963f8951d7dd42ce1faa777a6131634786b8a3524e6c397fbb2974d04e9c",
+      "sizeBytes": 100
+    },
+    {
+      "docId": "DOC-000019",
+      "custodian": "jsmith",
+      "docType": "attachment",
+      "parentId": "DOC-000018",
+      "fileName": "inner.pdf",
+      "sha256": "bd1c73f4c18f6e699cd2825060a9e72ca41727bc26152aa92bc0b073a4ff257f",
+      "sizeBytes": 100
+    },
+    {
+      "docId": "DOC-000021",
+      "custodian": "mlee",
+      "docType": "attachment",
+      "parentId": "DOC-000020",
+      "fileName": "outer.eml",
+      "sha256": "a0fa963f8951d7dd42ce1faa777a6131634786b8a3524e6c397fbb2974d04e9c",
+      "sizeBytes": 100
+    },
+    {
+      "docId": "DOC-000022",
+      "custodian": "mlee",
+      "docType": "attachment",
+      "parentId": "DOC-000020",
+      "fileName": "inner.pdf",
+      "sha256": "bd1c73f4c18f6e699cd2825060a9e72ca41727bc26152aa92bc0b073a4ff257f",
+      "sizeBytes": 100
+    },
+    {
+      "docId": "DOC-000023",
+      "custodian": "jsmith",
+      "docType": "email",
+      "parentId": null,
+      "fileName": "repeated-message.eml",
+      "sha256": "13616589077d007795d2ab38530fc64db90d3fcada40bf8e7910ab354c09376f",
+      "sizeBytes": 500,
+      "sentDate": "2024-04-02T09:30:00.100Z",
+      "from": "sender@example.com",
+      "to": [
+        "reviewer@example.com"
+      ],
+      "subject": "Repeated",
+      "body": "Identical text but separately sent messages."
+    },
+    {
+      "docId": "DOC-000024",
+      "custodian": "jsmith",
+      "docType": "email",
+      "parentId": null,
+      "fileName": "repeated-message.eml",
+      "sha256": "7b8f6b9612cc8d9c23b62834bfde137311b0cadee0e84b923a6a0e77e21ec9c5",
+      "sizeBytes": 500,
+      "sentDate": "2024-04-02T09:30:00.900Z",
+      "from": "sender@example.com",
+      "to": [
+        "reviewer@example.com"
+      ],
+      "subject": "Repeated",
+      "body": "Identical text but separately sent messages."
+    },
+    {
+      "docId": "DOC-000025",
+      "custodian": "jsmith",
+      "docType": "loose",
+      "parentId": null,
+      "fileName": "case-hash-a.txt",
+      "sha256": "bb4645a85dc3157ff99d409643afae7e505fb200228f7da74eeee38ddae44fcd",
+      "sizeBytes": 100
+    },
+    {
+      "docId": "DOC-000026",
+      "custodian": "mlee",
+      "docType": "loose",
+      "parentId": null,
+      "fileName": "case-hash-b.txt",
+      "sha256": "BB4645A85DC3157FF99D409643AFAE7E505FB200228F7DA74EEEE38DDAE44FCD",
+      "sizeBytes": 100
+    },
+    {
+      "docId": "DOC-000027",
+      "custodian": "mlee",
+      "docType": "email",
+      "parentId": null,
+      "fileName": "unicode.eml",
+      "sha256": "1c3c0251474f5b945e02307da79a5843dac108436f73431b150df79221381b8b",
+      "sizeBytes": 500,
+      "sentDate": "2024-04-03T08:00:00Z",
+      "from": "writer@example.com",
+      "to": [
+        "reader@example.com"
+      ],
+      "subject": "Review document",
+      "body": "Résumé attached."
+    },
+    {
+      "docId": "DOC-000028",
+      "custodian": "mlee",
+      "docType": "email",
+      "parentId": null,
+      "fileName": "unicode.eml",
+      "sha256": "a57fb6d2cd3e0bc7464138d5cb54adf0cd1a4fd70699498d4b5271bd1a496140",
+      "sizeBytes": 500,
+      "sentDate": "2024-04-03T08:00:00Z",
+      "from": "writer@example.com",
+      "to": [
+        "reader@example.com"
+      ],
+      "subject": "Review document",
+      "body": "Résumé attached."
+    },
+    {
+      "docId": "DOC-000029",
+      "custodian": "mlee",
+      "docType": "email",
+      "parentId": null,
+      "fileName": "shared-attachment.eml",
+      "sha256": "b98ab6ca4525996597bac11a25ba2c37f51f5af0ce5d1387145a9c16fbe95189",
+      "sizeBytes": 500,
+      "sentDate": "2024-04-04T08:00:00Z",
+      "from": "writer@example.com",
+      "to": [
+        "reader@example.com"
+      ],
+      "subject": "Second conversation",
+      "body": "An unrelated message with a shared attachment."
+    },
+    {
+      "docId": "DOC-000030",
+      "custodian": "mlee",
+      "docType": "attachment",
+      "parentId": "DOC-000029",
+      "fileName": "vendor-report.pdf",
+      "sha256": "812ffd6153e7cc868416c5311a64daad44ef784610adf830f27a080f89af757c",
+      "sizeBytes": 210455
+    },
+    {
+      "docId": "DOC-000031",
+      "custodian": "jsmith",
+      "docType": "email",
+      "parentId": null,
+      "fileName": "partial-collection.eml",
+      "sha256": "3c8b10ea5af4aed8412092519572d50c643011e3a98622fbf3e7dd6826428580",
+      "sizeBytes": 500,
+      "sentDate": "2024-04-05T08:00:00Z",
+      "from": "writer@example.com",
+      "to": [
+        "reader@example.com"
+      ],
+      "subject": "Partial collection",
+      "body": "Here are the files."
+    },
+    {
+      "docId": "DOC-000033",
+      "custodian": "mlee",
+      "docType": "email",
+      "parentId": null,
+      "fileName": "partial-collection.eml",
+      "sha256": "0e8af8efbbb9593c3774d7e9b5308df66aeb48c994ed4a6325226f8a982f6dc6",
+      "sizeBytes": 500,
+      "sentDate": "2024-04-05T08:00:00Z",
+      "from": "writer@example.com",
+      "to": [
+        "reader@example.com"
+      ],
+      "subject": "Partial collection",
+      "body": "Here are the files."
+    },
+    {
+      "docId": "DOC-000032",
+      "custodian": "jsmith",
+      "docType": "attachment",
+      "parentId": "DOC-000031",
+      "fileName": "one.pdf",
+      "sha256": "a9bb1a52d90216ca1fbaf230485d85a1232eaf54389a8b5b9bef1a02addef951",
+      "sizeBytes": 100
+    },
+    {
+      "docId": "DOC-000034",
+      "custodian": "mlee",
+      "docType": "attachment",
+      "parentId": "DOC-000033",
+      "fileName": "one.pdf",
+      "sha256": "a9bb1a52d90216ca1fbaf230485d85a1232eaf54389a8b5b9bef1a02addef951",
+      "sizeBytes": 100
+    },
+    {
+      "docId": "DOC-000035",
+      "custodian": "mlee",
+      "docType": "attachment",
+      "parentId": "DOC-000033",
+      "fileName": "two.pdf",
+      "sha256": "821af4580b25a676d91054e2ccd4febf87240ffe86bffe0752ca1c007a8d7919",
+      "sizeBytes": 100
     }
   ]
 }
